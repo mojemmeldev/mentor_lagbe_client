@@ -4,8 +4,8 @@
 
 ## Live URL
 
-- **Client Live Site:** [Add your deployed client URL here](https://your-live-site-url.com)
-- **Server/API:** [Add your deployed server URL here](https://your-server-url.com)
+- **Client Live Site: https://mentor-lagbe-client-xi.vercel.app
+-
 
 > Replace the placeholder URLs before submission.
 
